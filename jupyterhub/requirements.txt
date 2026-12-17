@@ -10,9 +10,9 @@ dockerspawner==14.0.0 \
 escapism==1.1.0 \
     --hash=sha256:add130e48a85bb1aaea3e74fb031f5033c7055aedb39a3265f923d5f40c3f974 \
     --hash=sha256:f35bf68009704cbd55dd834add47cc964c12e760cf08749f7cbe60ed882963a0
-jupyterhub-idle-culler==2.0.0 \
-    --hash=sha256:3273b865404f07ce20dc1f4526208e3d7941a2dfb82bf0bbe822724010a18509 \
-    --hash=sha256:a377454a115eb04da9beec5f8e9b20023f94f0259c12f1a590c44122d4bebd0b
+jupyterhub-idle-culler==2.1.0 \
+    --hash=sha256:2f32c2cdad2402b6dcaa1ec06b58428aed2190ab2ffac277c79dcc502b1e0287 \
+    --hash=sha256:9f841cac5cb98242e645244cff5ce938f3d79eacd0a38391975c24b970b625d0
 oauthenticator==17.4.0 \
     --hash=sha256:2b59a8d71f0e2822fad243837eb325b4d12b365c6aedfd3cc88f73e9f00486e8 \
     --hash=sha256:b1025d725dc406977299c87fedea2006fcabac3bea9d4e17f690d4dad044923e
